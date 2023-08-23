@@ -110,7 +110,7 @@ conda install -y python=3 numpy scipy sympy matplotlib \
 Open a terminal and change the working directory to a folder in which you would like to put all your files. Then, use [git](https://git-scm.com/) to download the code from the ae353 github repository by running this command:
 
 ```
-git clone https://github.com/gokulp01/ae353-fa23.git
+git clone https://github.com/uiuc-ae353/ae353-fa23
 ```
 
 This is a fork of Prof. Bretl's simulation environment. 
@@ -258,7 +258,7 @@ conda install -y python=3 numpy scipy sympy matplotlib \
 Open a terminal and change the working directory to a folder in which you would like to put all your files. Then, use [git](https://git-scm.com/) to download the code from the ae353 github repository by running this command:
 
 ```
-git clone https://github.com/gokulp01/ae353-fa23.git
+git clone https://github.com/uiuc-ae353/ae353-fa23
 ```
 
 This is a fork of Prof. Bretl's simulation environment. 
@@ -397,7 +397,7 @@ conda activate ae353
 Open a terminal and change the working directory to a folder in which you would like to put all your files. Then, use [git](https://git-scm.com/) to download the code from the ae353 github repository by running this command:
 
 ```
-git clone https://github.com/gokulp01/ae353-fa23.git
+git clone https://github.com/uiuc-ae353/ae353-fa23
 ```
 
 This is a fork of Prof. Bretl's simulation environment. 
