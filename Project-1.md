@@ -4,7 +4,9 @@
 
 The first project that you will complete this semester is to design, implement, and test a controller that uses a single-gimbal control moment gyroscope (CMG) to reorient a platform in a gravitational field, as pictured below:
 
-<img width="604" alt="image" src="https://github.com/uiuc-ae353/ae353-fa23/assets/143026883/dfab02a3-2d28-4a2f-8bc1-fbce30776dfc">
+<p align="center">
+  <img width="604" alt="image" src="https://github.com/uiuc-ae353/ae353-fa23/assets/143026883/dfab02a3-2d28-4a2f-8bc1-fbce30776dfc">
+</p>
 
 
 This system has three parts:
