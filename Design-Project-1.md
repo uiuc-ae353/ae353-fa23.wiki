@@ -158,7 +158,7 @@ Late submission will be penalized (by up to 25% for the first week of delay—pr
 
 ##### How do I get started?
 
-The first thing you should do is update your local copy of the repository with the DesignProblem01 file, to do this, please follow the [installation instructions](https://github.com/uiuc-ae353/ae353-fa23/wiki/Installation-instructions), very specifically, the 'Do this every time' section and finally run the command 
+The first thing you should do is update your local copy of the repository with the DesignProblem01 file, to do this, please follow the [installation instructions](https://github.com/uiuc-ae353/ae353-fa23/wiki/Installation-instructions), very specifically, follow the 'Do this every time' section and run the command 
 ```
 git pull
 ```
