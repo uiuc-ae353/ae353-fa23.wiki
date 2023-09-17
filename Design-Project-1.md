@@ -50,7 +50,7 @@ In these equations, the following variables are functions of time:
 
 * $q_1$ and $\dot{q}_1$ are the angle (rad) and angular velocity (rad/s) of the platform
 * $q_2$ and $\dot{q}_2$ are the angle (rad) and angular velocity (rad/s) of the gimbal
-* $\tau$ is the torque (N$\cdot$m) applied by the platform to the gimbal
+* $\tau$ is the torque (N.m) applied by the platform to the gimbal
 
 The following variable is also a function of time, although you may assume that it is constant (a PID controller was designed and implemented for you that tries to ensure this is true):
 
@@ -93,9 +93,9 @@ You are provided with the following:
 
 The system starts at whatever initial conditions you choose. The goal is to bring the platform back to rest at some desired angle that you get to choose. Careful! Not all platform angles may be achievable.
 
-### Your tasks {#cmg-your-tasks}
+### Your tasks 
 
-Please do the following things:
+**Please do the following things:**
 
 * Choose a platform angle that you want to achieve (you will likely find that there are exactly two choices).
 * Linearize the model about an equilibrium point that corresponds to this platform angle and express the result in state-space form.
@@ -110,7 +110,7 @@ More generally, please focus on generating results that could be used to support
 
 There are many ways to go beyond minimum requirements (what happens if you change the boom mass $m$? what happens if you change the rotor velocity $v_\text{rotor}$? is it possible to swing the platform from its "down" configuration to its "up" configuration?) — come talk to us if you want an extra challenge.
 
-Then, consider at least one of the following questions:
+**Then, consider at least one of the following questions:**
 - Is there a difference between the trajectory that is predicted by your linear model and the one that results from the nonlinear simulation?
 - How do the initial conditions affect the resulting motion?
 - How does the choice of goal angle affect the resulting motion?
@@ -136,7 +136,7 @@ This report will satisfy the following requirements:
 - It must tell a story that shows you have found and explored something that interests you.
 - It must acknowledge and cite any sources.
 - It should preferably be about 5 pages in length — it will be hard to show off your work with anything shorter, and it will be hard to keep readers’ attention with anything longer.
-You may never have used LATEX before. That’s fantastic! Help will be provided, and you will learn a lot. You will submit the PDF document produced using LATEX. In particular, we recommend using [Overleaf](https://www.overleaf.com/), an easy to use web-based LATEX editor.
+You may never have used LaTeX before. That’s fantastic! Help will be provided, and you will learn a lot. You will submit the PDF document produced using LaTeX. In particular, we recommend using [Overleaf](https://www.overleaf.com/), an easy to use web-based LaTeX editor.
 
 You may organize your report however you like, but a natural structure might be to have sections titled Introduction, Model, Design, Results, and Conclusion.
 
@@ -151,7 +151,7 @@ Your work will be evaluated based on:
 * (25%) Submission of working code 
 * (15%) Your report being formatted correctly  
 
-Late submission will be penalized (by up to 25% for the first week of delay—prorated for the actual amount of delay—and 50% after then), but extraordinary efforts may receive extra commendation. The focus of our evaluation of your report this time (as you learn how to use Latex) will be on content—we will not look at style, grammar, or any other aspect of your presentation, as long as there is no barrier to understanding your work.
+Late submission will be penalized (by up to 25% for the first week of delay—prorated for the actual amount of delay—and 50% after then), but extraordinary efforts may receive extra commendation. The focus of our evaluation of your report this time (as you learn how to use LaTeX) will be on content—we will not look at style, grammar, or any other aspect of your presentation, as long as there is no barrier to understanding your work.
 
 
 ### Frequently asked questions
