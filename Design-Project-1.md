@@ -118,7 +118,7 @@ Then, consider at least one of the following questions:
 In addition to above, you are also welcome to consider a similar question that you come up with on your own. Genuine efforts on performing extra work and gaining further insight into control of this system may attract bonus credits.
 
 ### Your deliverables
-We will use Canvas for submitting design projects. You must create a compressed folder (.zip) titled DP1-submission with the code and the report in the format described below and submit by
+We will use Canvas for submitting design projects. You must create a compressed folder (.zip) titled DP1-submission with the code and the report in the format described below and submit by **October 1, 11:59pm**
 
 
 ##### Code
