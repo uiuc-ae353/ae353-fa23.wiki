@@ -110,14 +110,16 @@ More generally, please focus on generating results that could be used to support
 
 There are many ways to go beyond minimum requirements (what happens if you change the boom mass $m$? what happens if you change the rotor velocity $v_\text{rotor}$? is it possible to swing the platform from its "down" configuration to its "up" configuration?) — come talk to us if you want an extra challenge.
 
-**Explicitly write down the solutions to the above posed questions**. For example, consider the question: Linearize the system about an equilibrium point and express the result in state-space form. You are expected to explicitly write down the matrices A, B, C, D (whichever is applicable in this scenario). Additionally, simply mentioning an equilibrium point is not sufficient -- reason it out mathematically or in words. 
-
 **Then, consider at least one of the following questions:**
 - Is there a difference between the trajectory that is predicted by your linear model and the one that results from the nonlinear simulation?
 - How do the initial conditions affect the resulting motion?
 - How does the choice of goal angle affect the resulting motion?
 
 In addition to above, you are also welcome to consider a similar question that you come up with on your own. Genuine efforts on performing extra work and gaining further insight into control of this system may attract bonus credits.
+
+
+**Explicitly write down the solutions to the above posed questions**. For example, consider the question: Linearize the system about an equilibrium point and express the result in state-space form. You are expected to explicitly write down the matrices A, B, C, D (whichever is applicable in this scenario). Additionally, simply mentioning an equilibrium point is not sufficient -- reason it out mathematically or in words. 
+
 
 ### Your deliverables
 We will use Canvas for submitting design projects. You must create a compressed folder (.zip) titled DP1-submission with the code and the report in the format described below and submit by **October 1, 11:59pm**
