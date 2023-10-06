@@ -4,8 +4,9 @@
 
 The second project that you will complete this semester is to design, implement, and test a controller that enables a client — who is not an engineer — to steer a differential-drive robot quickly and safely around obstacles as it moves along the inside of a rotating space station under artificial gravity while avoiding hazards, as pictured below:
 
+<p align="center">
 <img width="356" alt="image" src="https://github.com/uiuc-ae353/ae353-fa23/assets/143026883/658ae0d4-42a7-4659-a54b-dc3de4d3b454"> <img width="353" alt="image" src="https://github.com/uiuc-ae353/ae353-fa23/assets/143026883/56d9f65f-7a3b-4557-90c0-74e04ed1fba5">
-
+</p>
 
 This robot consists of a *chassis* (dark blue), a *left wheel* (orange), and a *right wheel* (also orange). It is called "differential-drive" because two separate motors allow a different torque to be applied to the left wheel and the right wheel:
 
@@ -28,7 +29,9 @@ Artificial gravity is also one way to mitigate the health impacts of microgravit
 
 Many [assessments of artificial gravity in space missions](https://ntrs.nasa.gov/api/citations/20070023306/downloads/20070023306.pdf) have been performed by NASA and others, resulting in concepts like [Nautilus-X](https://en.wikipedia.org/wiki/Nautilus-X) or the [Voyager Space Station](https://orbitalassembly.com/), a "space hotel" pictured below that may begin construction as early as 2026:
 
+<p align="center">
 <img width="729" alt="image" src="https://github.com/uiuc-ae353/ae353-fa23/assets/143026883/ef1ae70a-44a2-4a08-aaf4-4b6f934b2765">
+</p>
 
 ### Model {#segbot-model}
 
@@ -38,8 +41,9 @@ If we assume (incorrectly) that the inside of the space station is *flat* and no
 
 The details of the function $f$ get a little complicated:
 
+<p align="center">
 <img width="496" alt="Screenshot 2023-10-06 at 9 37 04 AM" src="https://github.com/uiuc-ae353/ae353-fa23/assets/143026883/4f6d6cd5-df73-43c6-a71b-4d906b7d0612">
-
+</p>
 
 So, you are encouraged to use the symbolic description of these equations of motion (given in DeriveEOM-Template.ipynb) that is provided with the project code -- there is no need to transcribe them yourself.
 
@@ -201,7 +205,11 @@ Your work will be evaluated based on completion of the tasks and the resulting d
 
 ##### How do I get started?
 
-The first thing you should do is follow the instructions to download and run course code (setup), verify that you can run the simulation, and mess around a little bit with different actuator commands (e.g., constant wheel torques) to get a sense for how the system responds.
+The first thing you should do is update your local copy of the repository with the DesignProblem02 file, to do this, please follow the [installation instructions](https://github.com/uiuc-ae353/ae353-fa23/wiki/Installation-instructions), very specifically, follow the 'Do this every time' section and run the command 
+```
+git pull
+```
+This will update your local copy of the repository with the code for Design Problem 02. Verify that you can run the simulation, and mess around a little bit with different actuator commands (e.g., constant wheel torques) to get a sense for how the system responds.
 
 After that, if you have read the entire project description and are not sure how to proceed, then take your best guess and ask a question on Canvas. Improving your ability to get unstuck by asking a good question is an explicit goal of this course.
 
