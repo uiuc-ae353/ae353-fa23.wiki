@@ -1,7 +1,6 @@
 ## Design Project \#2 (Differential-drive robot in artificial gravity)
 
-### System {#segbot-system}
-
+### System 
 The second project that you will complete this semester is to design, implement, and test a controller that enables a client — who is not an engineer — to steer a differential-drive robot quickly and safely around obstacles as it moves along the inside of a rotating space station under artificial gravity while avoiding hazards, as pictured below:
 
 <p align="center">
@@ -17,7 +16,7 @@ This robot consists of a *chassis* (dark blue), a *left wheel* (orange), and a *
 The client will be given an interface that allows them to specify where on the station ring — farther to the left or farther to the right — they would like the robot to go (this desired position is indicated by a yellow sphere). The job of your controller is to get the robot there while keeping it balanced upright.
 
 
-### Context {#segbot-context}
+### Context 
 
 A differential-drive transmission is a common design choice for mobile robots. For example, NASA used it in a prototype of [Robonaut](https://robonaut.jsc.nasa.gov/R1/sub/mobility.asp). You can read more about the reasons why in the textbook [Introduction to Autonomous Mobile Robots, Second Edition (Siegward, Nourbakhsh, and Scaramuzza, 2011)](https://mitpress.mit.edu/books/introduction-autonomous-mobile-robots-second-edition), also [available online](https://ieeexplore.ieee.org/book/6267528) (for free from the [library at Illinois](https://ieeexplore-ieee-org.proxy2.library.illinois.edu/servlet/opac?bknumber=6267528) and at other academic institutions). The two-wheeled, differential-drive design has, of course, also been popularized by [Segway](https://www.segway.com/robotics/commercial/).
 
@@ -33,7 +32,7 @@ Many [assessments of artificial gravity in space missions](https://ntrs.nasa.gov
 <img width="729" alt="image" src="https://github.com/uiuc-ae353/ae353-fa23/assets/143026883/ef1ae70a-44a2-4a08-aaf4-4b6f934b2765">
 </p>
 
-### Model {#segbot-model}
+### Model 
 
 If we assume (incorrectly) that the inside of the space station is *flat* and not *curved upward*, then the motion of the system is governed by ordinary differential equations with the following form (see [Studies of Systems with Nonholonomic Constraints: the Segway and the Chaplygin Sleigh (Tuttle, 2014)](https://docs.lib.purdue.edu/open_access_theses/386) for a derivation):
 
@@ -73,7 +72,7 @@ The provided DesignProblem02 folder within the repository contains the starter c
 
 
 
-### Your tasks {#segbot-your-tasks}
+### Your tasks 
 
 In this project, we would like you to be more specific about what you mean by "success" and to provide quantitative evidence supporting the claim that you have (or have not) succeeded. People often think about this in terms of **requirements** and **verifications**.
 
@@ -120,7 +119,7 @@ Most engineers would argue that this verification still needs improvement. For e
 Remember that your goal is to enable a non-expert to steer the robot safely around the station while avoiding obstacles. Think about requirements and verifications in terms of your client's needs. What must be satisfied by your control system to enable safe steering?
 
 
-#### Things you need to do {#to-do-segbot}
+#### Things you need to do 
 
 Please do the following things:
 
@@ -145,7 +144,7 @@ Then, consider at least one of the following questions:
 You are also welcome to consider a similar question that you come up with on your own. There are many ways to go beyond minimum requirements (how does the spin rate impact the performance of your controller? how fast is it possible to get the robot to move around the ring without it falling off, falling down, or hitting anything? how does performance vary with the choice of speed at which the robot tries to move?) — come talk to us if you want an extra challenge.
 
 
-### Your deliverables {#segbot-your-deliverables}
+### Your deliverables 
 
 We will use Canvas for submitting design projects. You must create a compressed folder (.zip) titled DP2-submission with the code and the report in the format described below and submit by :
 
