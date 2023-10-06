@@ -36,7 +36,9 @@ Many [assessments of artificial gravity in space missions](https://ntrs.nasa.gov
 
 If we assume (incorrectly) that the inside of the space station is *flat* and not *curved upward*, then the motion of the system is governed by ordinary differential equations with the following form (see [Studies of Systems with Nonholonomic Constraints: the Segway and the Chaplygin Sleigh (Tuttle, 2014)](https://docs.lib.purdue.edu/open_access_theses/386) for a derivation):
 
+<p align="center">
 <img width="357" alt="Screenshot 2023-10-06 at 9 34 29 AM" src="https://github.com/uiuc-ae353/ae353-fa23/assets/143026883/915d4944-f4bc-49f1-9988-a125764ac32b">
+</p>
 
 The details of the function $f$ get a little complicated:
 
