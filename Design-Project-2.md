@@ -128,7 +128,8 @@ Please do the following things:
 * Define a requirement and a verification.
 * Linearize the equations of motion.
 * Show that the linearized system is controllable.
-* Design a stable controller -- explain your design process and show that the designed controller is asymptotically stable. The controller design must be an honest effort at achieving the goal of moving around the track as fast as possible.
+* Choose an equilibrium point.
+* Design a stable controller -- explain your design process and show that the designed controller is asymptotically stable for the linearized system. The controller design must be an honest effort at achieving the goal of moving around the track as fast as possible.
 * Implement this controller and test it in simulation.
 * Follow the instructions you wrote to verify that your requirement is (or is not) satisfied –- clearly explain the steps involved in the report.
 
@@ -140,7 +141,7 @@ Then, consider at least one of the following questions:
 * How fast is it possible to get the robot to move around the track without it falling off?
 * How does performance (e.g., quantified by lateral error) vary with the choice of speed at which the robot tries to move?
 * How much can the track be tilted (see ground_pitch in the code) and still have your controller work?
-* Doesitmatteriftherobotstartsfromrestorstartsalreadymoving(seeinitial_speed in the code)?
+* Does it matter if the robot starts from rest or starts already moving (see initial_speed in the code)?
 * Is it possible to completely eliminate lateral error (for example), despite not knowing the shape of the track?
 
 You are also welcome to consider a similar question that you come up with on your own. There are many ways to go beyond minimum requirements (how does the spin rate impact the performance of your controller? how fast is it possible to get the robot to move around the ring without it falling off, falling down, or hitting anything? how does performance vary with the choice of speed at which the robot tries to move?) — come talk to us if you want an extra challenge.
@@ -174,7 +175,12 @@ This code will satisfy the following requirements:
   * *References.* Cite any sources, including the work of your colleagues.
 * It should preferably be about 5 pages in length — it will be hard to show off your work with anything shorter, and it will be hard to keep readers’ attention with anything longer.
 
-Before compressing your files into a compressed zip file for submission, the project folder should look like this:
+### Submission Instructions
+To make it easier logistically, there will be *two* assigned submissions for this project on Canvas. Please submit the following *separately*:
+* Report: Submit a pdf version of your report
+* Code: Compress your code into a zip file and submit the zip file. 
+
+*Please note:* You will be allowed only *one* late submission for this project.
 
 ### Evaluation
 
