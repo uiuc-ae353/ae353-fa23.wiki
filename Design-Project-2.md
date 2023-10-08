@@ -149,7 +149,7 @@ You are also welcome to consider a similar question that you come up with on you
 
 ### Your deliverables 
 
-We will use Canvas for submitting design projects. You must create a compressed folder (.zip) titled DP2-submission with the code and the report in the format described below and submit by :
+We will use Canvas for submitting design projects. You must create a compressed folder (.zip) titled DP2-submission with the code and the report in the format described below and submit by October 22, 23:59:59:
 
 ##### Code:
 This code will satisfy the following requirements:
