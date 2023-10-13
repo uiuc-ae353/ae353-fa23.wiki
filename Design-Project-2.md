@@ -59,7 +59,7 @@ In these equations:
 * $\tau_R$ is the **right wheel torque** ($N\cdot\text{m}$) applied by the chassis to the right wheel -- positive torque will cause this wheel to rotate forward
 * $\tau_L$ is the **left wheel torque** ($N\cdot\text{m}$) applied by the chassis to the left wheel -- positive torque will cause this wheel to rotate forward
 
-Sensors provide measurements of all these variables (although these sensors do *not* provide any information about the station ring --- the extent to which it is curving upward or the location of obstacles, for example). Actuators allow you to choose what torques will be applied, up to a maximum of $\pm 1\;\text{N}\cdot\text{m}$.
+Sensors provide measurements of all these variables (although these sensors do *not* provide any information about the station ring --- the extent to which it is curving upward or the location of obstacles, for example). Actuators allow you to choose what torques will be applied, up to a maximum of $± 1 N\cdot\text{m}$.
 
 **The goal is to design a controller that enables a client who is not an engineer to steer the robot as fast as possible around the ring of the space station without causing it to fall off the edge or to hit any obstacles.**
 
@@ -90,7 +90,7 @@ This requirement is not detailed. One way to improve it would be to say what it 
 
 This requirement is not quantifiable. One way to improve it would be to say how close:
 
-> The wheel center shall remain within $\pm 0.1~\text{meters}$ of the ring centerline.
+> The wheel center shall remain within $± 0.1 meters$ of the ring centerline.
 
 Most engineers would argue that this requirement still needs improvement. How long must the wheel center remain close to the centerline of the ring? Is there an upper bound on the time it must take for the wheel center to get close to the centerline of the ring, assuming it starts somewhere else? Must this requirement be satisfied only if the station is spinning at its nominal rate, or must it be satisfied for any spin rate within certain bounds? Must this requirement be satisfied no matter what the initial conditions are? Or, are there particular operating conditions within which the requirement applies? How fast must the robot be moving along the ring? Must the robot remain upright and moving at all in order to satisfy this requirement, or can it fall over and remain still so long as its wheel center is near the centerline of the ring when it falls? These are examples of reasonable questions that might be asked by an engineer reviewing the requirement. Your task is to define *one* requirement---that is quantifiable, relevant, and detailed---that makes clear what the system you are designing must do in order for your goal to be achieved.
 
@@ -99,7 +99,7 @@ Most engineers would argue that this requirement still needs improvement. How lo
 
 A **verification** is a test that you will perform to make sure that the system you are designing meets a given requirement. A good verification is based on a measurement---it checks that a quantity is in the range specified by the requirement. A good verification also has a set of instructions for how to make the measurement (an experimental protocol) and for how to interpret the results (methods of data analysis and visualization that provide evidence the requirement has been met). Consider the requirement given above (which, as we have said, still needs improvement):
 
-> The wheel center shall remain within $\pm 0.1~\text{meters}$ of the ring centerline.
+> The wheel center shall remain within $± 0.1 meters$ of the ring centerline.
 
 Here is a verification of this requirement that most engineers would consider unacceptable:
 
