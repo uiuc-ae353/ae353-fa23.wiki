@@ -123,9 +123,10 @@ point to the center of next target ring is one particular option.
 * Your report must contain a section (in words) about how the controller was designed -- make sure to include all relevant mathematical formulations. 
 
 ### Bonus Questions
-#### Early submission:
+#### Bonus 1: Early submission:
 **If you submit all your deliverables 2 days before the deadline (i.e. by 12/01/2023, 11:59PM), you will be given a full 7% bonus credit.**
- 
+
+ #### Bonus 2: Minimizing Time to Rings 
 Once you have a working control design, you can turn your attention to the following additional
 analysis for bonus points:
 * Designing a controller that can reach the last ring through 5 or more rings – you should
@@ -135,7 +136,6 @@ under a title “Bonus Work”. (up to 5 bonus points)
     * You will have to describe your strategy for avoiding
 collisions between the drone and the rings and also show relevant results in the report. The drone
 should reach the final ring – passing through all the rings – to get bonus points.
- #### Minimizing Time to Rings
 * The goal in this project is to minimize the time your drone takes to reach the last
 ring. Please record the timings if the drone is successful in reaching the last state, and include them in your report.
 
