@@ -147,7 +147,7 @@ ring. Please record the timings if the drone is successful in reaching the last 
 ### Deliverables
 We will use Canvas for submitting design projects and the video file. You must create a compressed folder (.zip) titled DP3-submission with the
 code and the report in the format described below and submit by 11:59PM CST on December
-6.
+3 (early submission bonus by 11:59 PM, December 1).
 
 
 #### Code:
