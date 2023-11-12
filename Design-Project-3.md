@@ -125,6 +125,8 @@ point to the center of next target ring is one particular option.
 ### Bonus Questions
 #### Bonus 1: Early submission:
 **If you submit all your deliverables 2 days before the deadline (i.e. by 12/01/2023, 11:59PM), you will be given a full 7% bonus credit.**
+*Please note:* If you choose to submit before time, please do not submit a second time after Friday -- if you choose to, please email the TA (gokulp2@illinois.edu) or else, only your first submission will be marked.
+
 
  #### Bonus 2: Minimizing Time to Rings 
 Once you have a working control design, you can turn your attention to the following additional
@@ -191,4 +193,21 @@ To make it easier logistically, there will be *three* assigned submissions for t
 ### Evaluation
 Your work will be evaluated based on completion of the tasks and the resulting description
 of the results, on submission of working code, video and your report being formatted correctly.
+
+*Please note:* You will be allowed only *one* late submission for this project.
+
+
+### Frequently asked questions
+
+
+##### How do I get started?
+
+The first thing you should do is update your local copy of the repository with the DesignProblem02 file, to do this, please follow the [installation instructions](https://github.com/uiuc-ae353/ae353-fa23/wiki/Installation-instructions), very specifically, follow the 'Do this every time' section and run the command 
+```
+git pull
+```
+This will update your local copy of the repository with the code for Design Problem 02. Verify that you can run the simulation, and mess around a little bit with different actuator commands (e.g., constant wheel torques) to get a sense for how the system responds.
+
+After that, if you have read the entire project description and are not sure how to proceed, then take your best guess and ask a question on Canvas. Improving your ability to get unstuck by asking a good question is an explicit goal of this course.
+
 
