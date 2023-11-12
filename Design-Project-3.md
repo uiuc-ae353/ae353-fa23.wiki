@@ -94,7 +94,7 @@ replace it with any other .png image.
 * students – You need this folder and the files in it only if you would like to race with your classmates. If you want to test multiple controllers, you have
 to place the following two files for each controller in the students subfolder:
   * template.py – provides a sample code of stand-alone Python controller file. (You
-should create such a Python file to rce against your friends, i.e., all your code
+should create such a Python file to race against your friends, i.e., all your code
 for controller design should be inside the RobotController class of the Python
 file. You can copy A, B, and C matrix values directly and use it in this file).
   * template.png – the image that will show up on the top of the drone running
