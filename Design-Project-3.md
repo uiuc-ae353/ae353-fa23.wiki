@@ -148,7 +148,7 @@ code and the report in the format described below and submit by 11:59PM CST on D
 6.
 
 
-#### Code
+#### Code:
 This code will satisfy the following requirements:
 * It must be in a folder called code (lower case).
 * It must include a single notebook called GenerateResults.ipynb that could be used
@@ -158,7 +158,7 @@ for GenerateResults.ipynb to function.
 * It must not rely on any dependencies other than those associated with the conda
 environment described by ae353-bullet.yml.
 
-##### Report:
+#### Report:
 * It must be a single PDF document that conforms to the guidelines for [Preparation of Papers for AIAA Technical Conferences](https://www.aiaa.org/events-learning/events/Technical-Presenter-Resources). In particular, you **must** use either the [Word](https://www.aiaa.org/docs/default-source/uploadedfiles/aiaa-forums-shared-universal-content/preparation-of-papers-for-technical-conferences.docx?sfvrsn=e9a97512_10) or [LaTeX](https://www.overleaf.com/latex/templates/latex-template-for-the-preparation-of-papers-for-aiaa-technical-conferences/rsssbwthkptn#.WbgUXMiGNPZ) manuscript template.
 * It must have a descriptive title that begins with "DP3" (e.g., "DP3: <Title>").
 * It must have the author name and affiliations.
@@ -175,13 +175,20 @@ environment described by ae353-bullet.yml.
   * *References.* Cite any sources, including the work of your colleagues.
 * It should preferably be about 5 pages in length — it will be hard to show off your work with anything shorter, and it will be hard to keep readers’ attention with anything longer.
 
+#### Video:
+* You are also required to submit a video showing your drone moving from the initial position to the final goal ring.
+* There will be a separate Canvas submission section for video submission.
+* You can record the video using a screenrecorder or use PyBullet's in-built video recorder, the code for the same is provided in the template file. 
+
+
 #### Submission Instructions (for code and report) 
-To make it easier logistically, there will be *two* assigned submissions for this project on Canvas. Please submit the following *separately*:
+To make it easier logistically, there will be *three* assigned submissions for this project on Canvas. Please submit the following *separately*:
 * Report: Submit a pdf version of your report
 * Code: Compress your code into a zip file and submit the zip file. 
+* Video: Submit your video as a .mp4 file. 
 
 
 ### Evaluation
 Your work will be evaluated based on completion of the tasks and the resulting description
-of the results, on submission of working code, and your report being formatted correctly.
+of the results, on submission of working code, video and your report being formatted correctly.
 
