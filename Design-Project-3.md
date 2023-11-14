@@ -165,7 +165,7 @@ environment described by ae353-bullet.yml.
 * It must have a descriptive title that begins with "DP3" (e.g., "DP3: <Title>").
 * It must have the author name and affiliations.
 * It must tell a story that shows you have found and explored something that interests you. 
-* You may organize your report however you like, but a natural structure might be to have these sections:
+* You may organize your report however you like, but it should at the minimum have these sections:
   * *Abstract.* Summarize your entire report in one short paragraph.
   * *Nomenclature.* List all symbols used in your report, with units.
   * *Introduction.* Prepare the reader to understand the rest of your report and how it fits within a broader context.
