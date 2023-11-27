@@ -3,7 +3,7 @@
 
 ### System 
 
-The fourth project that you will complete this semester is to design, implement, and test a controller that enables a quadrotor - aka "the drone" - to race through rings from start to finish without crashing:
+The third project that you will complete this semester is to design, implement, and test a controller that enables a quadrotor - aka "the drone" - to race through rings from start to finish without crashing:
 
 <p align="center">
 <img width="789" alt="image" src="https://github.com/uiuc-ae353/ae353-fa23/assets/143026883/d48c4015-abfa-4d90-8828-4ec10e19ed61">
