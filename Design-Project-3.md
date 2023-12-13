@@ -134,9 +134,6 @@ analysis for bonus points:
 * Designing a controller that can reach the last ring through 5 or more rings – you should
 submit working code for verification and also mention this addition work in the report
 under a title “Bonus Work”. (up to 5 bonus points)
-
-or
-
 * Designing a controller that can reach the final ring while avoiding collision with the rings in the arena. (up to 10 bonus points)
     * You will have to describe your strategy for avoiding
 collisions between the drone and the rings and also show relevant results in the report. The drone
